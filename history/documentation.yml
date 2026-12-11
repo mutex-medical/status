@@ -1,7 +1,7 @@
 url: $STATUS_API_ENDPOINT
 status: up
 code: 200
-responseTime: 860
-lastUpdated: 2026-12-10T23:11:40.248Z
+responseTime: 618
+lastUpdated: 2026-12-11T23:11:46.791Z
 startTime: 2026-06-10T03:19:33.000Z
 generator: Upptime <https://github.com/upptime/upptime>
